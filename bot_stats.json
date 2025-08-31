@@ -1,0 +1,123 @@
+{
+  "totalJoins": 38,
+  "dailyJoins": 18,
+  "weeklyJoins": 38,
+  "monthlyJoins": 38,
+  "ticketsByType": {
+    "GENERAL": 30,
+    "URGENT": 6,
+    "SUGGESTION": 1,
+    "TECHNICAL": 1
+  },
+  "userStats": [
+    [
+      "1404211720330805368",
+      {
+        "totalRequests": 9,
+        "lastRequest": "2025-08-31T01:24:42.147Z",
+        "avgResponseTime": 0,
+        "satisfaction": 0
+      }
+    ],
+    [
+      "1394642557232873564",
+      {
+        "totalRequests": 5,
+        "lastRequest": "2025-08-31T01:13:36.675Z",
+        "avgResponseTime": 0,
+        "satisfaction": 0
+      }
+    ],
+    [
+      "235088799074484224",
+      {
+        "totalRequests": 1,
+        "lastRequest": "2025-08-30T18:43:10.135Z",
+        "avgResponseTime": 0,
+        "satisfaction": 0
+      }
+    ],
+    [
+      "1405006632269643816",
+      {
+        "totalRequests": 1,
+        "lastRequest": "2025-08-30T19:46:08.469Z",
+        "avgResponseTime": 0,
+        "satisfaction": 0
+      }
+    ],
+    [
+      "1373993137147478027",
+      {
+        "totalRequests": 13,
+        "lastRequest": "2025-08-30T23:00:30.646Z",
+        "avgResponseTime": 0,
+        "satisfaction": 5
+      }
+    ],
+    [
+      "1403096054718791742",
+      {
+        "totalRequests": 6,
+        "lastRequest": "2025-08-31T01:13:20.073Z",
+        "avgResponseTime": 0,
+        "satisfaction": 5
+      }
+    ],
+    [
+      "1409715696237281380",
+      {
+        "totalRequests": 2,
+        "lastRequest": "2025-08-31T01:25:17.752Z",
+        "avgResponseTime": 0,
+        "satisfaction": 0
+      }
+    ],
+    [
+      "1400261912406659154",
+      {
+        "totalRequests": 1,
+        "lastRequest": "2025-08-30T23:00:39.177Z",
+        "avgResponseTime": 0,
+        "satisfaction": 0
+      }
+    ]
+  ],
+  "responseTime": [],
+  "satisfaction": [
+    5,
+    5,
+    5,
+    5,
+    5
+  ],
+  "busyHours": [
+    9,
+    3,
+    0,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    2,
+    0,
+    10
+  ],
+  "lastResetDate": "Sun Aug 31 2025",
+  "lastWeekReset": 36,
+  "lastMonthReset": 7
+}
